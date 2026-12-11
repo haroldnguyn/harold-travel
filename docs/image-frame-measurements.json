@@ -1,0 +1,397 @@
+[
+  {
+    "width": 360,
+    "height": 820,
+    "max": 480,
+    "rows": [
+      {
+        "key": "hanoi-hero",
+        "source": "sourcing-hanoi-phone-small.webp",
+        "width": 360,
+        "height": 557.59375,
+        "ratio": 0.8275862068965517,
+        "position": "50% 52%"
+      },
+      {
+        "key": "haiphong-terminal",
+        "source": "haiphong-terminal-small.webp",
+        "width": 326,
+        "height": 196,
+        "ratio": 1.5045871559633028,
+        "position": "50% 50%"
+      },
+      {
+        "key": "bat-trang-workshop",
+        "source": "bat-trang-workshop-small.webp",
+        "width": 326,
+        "height": 196,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "hanoi-lake",
+        "source": "hanoi-lake-small.webp",
+        "width": 328,
+        "height": 155,
+        "ratio": 1.5047619047619047,
+        "position": "50% 54%"
+      },
+      {
+        "key": "ha-long",
+        "source": "ha-long-small.webp",
+        "width": 326,
+        "height": 190.796875,
+        "ratio": 1.5045871559633028,
+        "position": "50% 62%"
+      },
+      {
+        "key": "food",
+        "source": "food-small.webp",
+        "width": 326,
+        "height": 190.796875,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "ninh-binh",
+        "source": "ninh-binh-small.webp",
+        "width": 326,
+        "height": 190.796875,
+        "ratio": 1.4977168949771689,
+        "position": "50% 64%"
+      },
+      {
+        "key": "hanoi",
+        "source": "hanoi-small.webp",
+        "width": 326,
+        "height": 190.796875,
+        "ratio": 1.4977168949771689,
+        "position": "50% 50%"
+      },
+      {
+        "key": "sa-pa",
+        "source": "sa-pa-small.webp",
+        "width": 326,
+        "height": 190.796875,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      }
+    ]
+  },
+  {
+    "width": 640,
+    "height": 900,
+    "max": 720,
+    "rows": [
+      {
+        "key": "hanoi-hero",
+        "source": "sourcing-hanoi-phone.webp",
+        "width": 640,
+        "height": 612,
+        "ratio": 0.8268733850129198,
+        "position": "50% 52%"
+      },
+      {
+        "key": "haiphong-terminal",
+        "source": "haiphong-terminal-small.webp",
+        "width": 246.5,
+        "height": 251.78125,
+        "ratio": 1.4972067039106145,
+        "position": "50% 50%"
+      },
+      {
+        "key": "bat-trang-workshop",
+        "source": "bat-trang-workshop-small.webp",
+        "width": 246.5,
+        "height": 251.78125,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "hanoi-lake",
+        "source": "hanoi-lake.webp",
+        "width": 596,
+        "height": 155,
+        "ratio": 1.5012594458438286,
+        "position": "50% 54%"
+      },
+      {
+        "key": "ha-long",
+        "source": "ha-long-small.webp",
+        "width": 289,
+        "height": 190,
+        "ratio": 1.5023474178403755,
+        "position": "50% 62%"
+      },
+      {
+        "key": "food",
+        "source": "food-small.webp",
+        "width": 289,
+        "height": 190,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "ninh-binh",
+        "source": "ninh-binh-small.webp",
+        "width": 289,
+        "height": 190,
+        "ratio": 1.4953271028037383,
+        "position": "50% 64%"
+      },
+      {
+        "key": "hanoi",
+        "source": "hanoi-small.webp",
+        "width": 289,
+        "height": 190,
+        "ratio": 1.4953271028037383,
+        "position": "50% 50%"
+      },
+      {
+        "key": "sa-pa",
+        "source": "sa-pa-small.webp",
+        "width": 289,
+        "height": 190,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      }
+    ]
+  },
+  {
+    "width": 900,
+    "height": 900,
+    "max": 1024,
+    "rows": [
+      {
+        "key": "hanoi-hero",
+        "source": "sourcing-hanoi-small.webp",
+        "width": 900,
+        "height": 630,
+        "ratio": 2,
+        "position": "50% 52%"
+      },
+      {
+        "key": "haiphong-terminal",
+        "source": "haiphong-terminal-small.webp",
+        "width": 151.5,
+        "height": 284.671875,
+        "ratio": 1.5,
+        "position": "50% 50%"
+      },
+      {
+        "key": "bat-trang-workshop",
+        "source": "bat-trang-workshop-small.webp",
+        "width": 151.5,
+        "height": 284.671875,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "hanoi-lake",
+        "source": "hanoi-lake-small.webp",
+        "width": 386.5,
+        "height": 189,
+        "ratio": 1.5,
+        "position": "50% 54%"
+      },
+      {
+        "key": "ha-long",
+        "source": "ha-long-small.webp",
+        "width": 454.90625,
+        "height": 384.28125,
+        "ratio": 1.496969696969697,
+        "position": "50% 58%"
+      },
+      {
+        "key": "food",
+        "source": "food-small.webp",
+        "width": 406,
+        "height": 190,
+        "ratio": 1.3284023668639053,
+        "position": "50% 50%"
+      },
+      {
+        "key": "ninh-binh",
+        "source": "ninh-binh-small.webp",
+        "width": 406,
+        "height": 190,
+        "ratio": 1.4966666666666666,
+        "position": "50% 64%"
+      },
+      {
+        "key": "hanoi",
+        "source": "hanoi-small.webp",
+        "width": 406,
+        "height": 190,
+        "ratio": 1.4966666666666666,
+        "position": "50% 50%"
+      },
+      {
+        "key": "sa-pa",
+        "source": "sa-pa-small.webp",
+        "width": 406,
+        "height": 190,
+        "ratio": 1.3323442136498516,
+        "position": "50% 50%"
+      }
+    ]
+  },
+  {
+    "width": 1200,
+    "height": 900,
+    "max": 1439,
+    "rows": [
+      {
+        "key": "hanoi-hero",
+        "source": "sourcing-hanoi-small.webp",
+        "width": 1200,
+        "height": 630,
+        "ratio": 2.001669449081803,
+        "position": "50% 52%"
+      },
+      {
+        "key": "haiphong-terminal",
+        "source": "haiphong-terminal-small.webp",
+        "width": 236.265625,
+        "height": 317.921875,
+        "ratio": 1.5,
+        "position": "50% 50%"
+      },
+      {
+        "key": "bat-trang-workshop",
+        "source": "bat-trang-workshop-small.webp",
+        "width": 236.265625,
+        "height": 317.921875,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "hanoi-lake",
+        "source": "hanoi-lake.webp",
+        "width": 506,
+        "height": 244,
+        "ratio": 1.5013054830287207,
+        "position": "50% 54%"
+      },
+      {
+        "key": "ha-long",
+        "source": "ha-long.webp",
+        "width": 596.71875,
+        "height": 406.609375,
+        "ratio": 1.5,
+        "position": "50% 58%"
+      },
+      {
+        "key": "food",
+        "source": "food-small.webp",
+        "width": 257,
+        "height": 168,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "ninh-binh",
+        "source": "ninh-binh-small.webp",
+        "width": 257,
+        "height": 168,
+        "ratio": 1.5,
+        "position": "50% 64%"
+      },
+      {
+        "key": "hanoi",
+        "source": "hanoi-small.webp",
+        "width": 257,
+        "height": 168,
+        "ratio": 1.5,
+        "position": "50% 50%"
+      },
+      {
+        "key": "sa-pa",
+        "source": "sa-pa-small.webp",
+        "width": 257,
+        "height": 168,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      }
+    ]
+  },
+  {
+    "width": 1600,
+    "height": 970,
+    "max": null,
+    "rows": [
+      {
+        "key": "hanoi-hero",
+        "source": "sourcing-hanoi.webp",
+        "width": 1600,
+        "height": 679,
+        "ratio": 2,
+        "position": "50% 52%"
+      },
+      {
+        "key": "haiphong-terminal",
+        "source": "haiphong-terminal-small.webp",
+        "width": 276.75,
+        "height": 350.296875,
+        "ratio": 1.5,
+        "position": "50% 50%"
+      },
+      {
+        "key": "bat-trang-workshop",
+        "source": "bat-trang-workshop-small.webp",
+        "width": 276.75,
+        "height": 350.296875,
+        "ratio": 1.3344947735191637,
+        "position": "50% 50%"
+      },
+      {
+        "key": "hanoi-lake",
+        "source": "hanoi-lake.webp",
+        "width": 587.5,
+        "height": 244,
+        "ratio": 1.5029354207436398,
+        "position": "50% 54%"
+      },
+      {
+        "key": "ha-long",
+        "source": "ha-long.webp",
+        "width": 697.078125,
+        "height": 464.71875,
+        "ratio": 1.5,
+        "position": "50% 58%"
+      },
+      {
+        "key": "food",
+        "source": "food-small.webp",
+        "width": 303,
+        "height": 207,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      },
+      {
+        "key": "ninh-binh",
+        "source": "ninh-binh-small.webp",
+        "width": 303,
+        "height": 207,
+        "ratio": 1.4981273408239701,
+        "position": "50% 64%"
+      },
+      {
+        "key": "hanoi",
+        "source": "hanoi-small.webp",
+        "width": 303,
+        "height": 207,
+        "ratio": 1.4981273408239701,
+        "position": "50% 50%"
+      },
+      {
+        "key": "sa-pa",
+        "source": "sa-pa-small.webp",
+        "width": 303,
+        "height": 207,
+        "ratio": 1.3333333333333333,
+        "position": "50% 50%"
+      }
+    ]
+  }
+]
