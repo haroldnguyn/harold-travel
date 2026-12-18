@@ -477,3 +477,28 @@ label .service-detail-label{font-size:inherit;font-weight:inherit;color:inherit}
   .buyer-path-image{min-height:196px}
   .buyer-path-copy{padding:18px}
 }
+
+/* Two equal paths: travel and business */
+.sourcing-hero{height:auto;min-height:clamp(640px,86svh,860px)}
+.sourcing-hero .hero-copy{max-width:900px}
+.sourcing-hero h1{font-size:clamp(4.6rem,7.4vw,7.6rem)}
+.path-choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px;max-width:860px}
+.path-card{display:flex;flex-direction:column;gap:8px;padding:22px 24px 22px;border:1px solid #ffffff38;border-radius:14px;background:#0f2a24b8;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 14px 34px #0b1f1a40;transition:border-color .2s,transform .2s}
+.path-card:hover{border-color:#f7e6be99;transform:translateY(-2px)}
+.path-label{display:flex;align-items:center;gap:7px;margin:0;color:#f8dbaf;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.path-label .icon{font-size:1.1rem;letter-spacing:0}
+.path-card h2{margin:0;color:#fff9ef;font:400 clamp(1.9rem,2.6vw,2.4rem)/1.02 var(--serif);letter-spacing:-.01em}
+.path-card>p:not(.path-label){margin:0;color:#f3efe4;font-size:.98rem;line-height:1.5}
+.path-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:auto;padding-top:10px}
+.path-actions .button{min-height:48px;border-radius:7px}
+.text-button.light{color:#fff4dc;border-bottom-color:#fff4dc80}
+.text-button.light:hover{color:#fff;border-color:#fff}
+.hero-location{z-index:1}
+@media (max-width:780px){
+  .sourcing-hero{min-height:0}
+  .sourcing-hero .hero-wrap{padding-block:44px 70px}
+  .sourcing-hero h1{font-size:clamp(3.9rem,14vw,5.4rem)}
+  .path-choice{grid-template-columns:1fr;gap:12px;margin-top:24px}
+  .path-card{padding:18px 18px 18px}
+  .sourcing-hero .hero-description{max-width:none}
+}
