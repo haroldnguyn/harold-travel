@@ -118,7 +118,10 @@ document.addEventListener("click", (event) => {
   if (menu.getAttribute("aria-expanded") === "true" && !event.target.closest(".site-header")) setMenu(false);
 });
 nav.addEventListener("click", (event) => {
-  if (event.target.closest("a")) setMenu(false);
+  const link = event.target.closest("a");
+  if (!link) return;
+  setMenu(false);
+  markCurrentNavigation(link.hash);
 });
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
@@ -350,7 +353,10 @@ document.getElementById("edit-inquiry").addEventListener("click", () => {
 form.querySelector("button[type=submit]").disabled = false;
 
 function updateNavigationLocation() {
-  const section = location.hash;
+  markCurrentNavigation(location.hash);
+}
+
+function markCurrentNavigation(section) {
   nav.querySelectorAll("a").forEach((item) => {
     if (item.hash === section) {
       item.setAttribute("aria-current", "location");
