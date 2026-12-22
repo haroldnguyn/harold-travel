@@ -19,6 +19,13 @@ Harold Nguyen coordinates Vietnam sourcing remotely and factory visits from Hano
 - Retain original licenses and credit new photographs. Keep site images local, responsive and appropriately described.
 - Use `dist/contact.js` only for public channel details. Tokens and verification codes belong in provider-owned, server-side settings. Public publishing and actions in Harold’s account require his authorization.
 
+## Design (approved by Harold on 22 December 2026)
+
+- `dist/theme.css` sits on top of `dist/styles.css` on every page. The homepage uses `<body class="home">` for the see-through header over the Hạ Long hero; inner pages (buyer guide, credits, privacy) use the solid header and the static footer.
+- Fonts are served from `dist/assets`: Fraunces for headings and italics, DM Sans for body text, Archivo for labels and buttons. Licences sit beside them.
+- Colours come from the Hạ Long sunset hero: peach, coral, pink-violet, navy and teal. Keep heading text readable on light and dark backgrounds.
+- Photos of Harold stay in original colour (no black and white). No photos with other recognisable people. Do not reuse photos that the Harold Edu site already uses, and do not use the doorway photo.
+
 ## Finish each change
 
 Run `python3 scripts/check.py` and the browser smoke test for changes affecting user flows. Check the affected sections on a phone and a desktop width. Record key assumptions and verification status. Keep commits reviewable and use the existing Site only when the task includes deployment.

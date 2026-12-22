@@ -472,3 +472,8 @@ h1 em,h2 em,h3 em,.statement-text em{font-weight:400;background:linear-gradient(
 .cine-band-quote em,.business-copy h2 em,.plan-intro h2 em,.sourcing-section h2 em{font-weight:400;background:linear-gradient(100deg,#ffe6d6 0%,#ffd2c2 50%,#f1d2ee 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .cine-band-quote{text-shadow:0 2px 24px #0e1b3199}
 .journey-grid[data-filter="all"] .journey-featured .card-copy h3,.journey-card h3{text-shadow:0 2px 18px #0e1b3166}
+/* Inner pages: guide, credits, privacy */
+.header-wrap:not(:has(.site-nav)) .header-social{margin-left:auto}
+.legal h2,.legal h3{font-variation-settings:"opsz" 40;letter-spacing:-.008em}
+.legal h3{font-weight:450}
+.legal h1{font-variation-settings:"opsz" 96;letter-spacing:-.016em}
