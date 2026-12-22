@@ -104,7 +104,7 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:300;color:var(--accent)}
 .statement-sign{display:flex;align-items:center;gap:14px;padding-bottom:10px}
 .sign-mark{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:50%;border:1px solid var(--brass);font:italic 300 1.7rem/1 var(--serif);color:var(--accent)}
 .statement-sign strong{display:block;font:400 1.12rem/1.2 var(--serif)}
-.statement-sign p span{display:block;margin-top:3px;font:600 .66rem/1.3 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--text)}
+.sign-name>span{display:block;margin-top:3px;font:600 .66rem/1.3 var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--text)}
 .statement-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .statement-facts li{padding:24px 24px 0 0}
 .statement-facts li+li{padding-left:24px;border-left:1px solid var(--line)}
@@ -439,3 +439,23 @@ summary::after{color:var(--coral)}
 }
 .sourcing-brief .button.primary{background:var(--white);color:var(--ink)}
 .sourcing-brief .button.primary:hover{background:var(--peach)}
+
+/* Harold's own photos in the statement and factory-visit sections */
+@media (min-width:781px){.statement-inner{grid-template-columns:minmax(0,1fr) minmax(260px,340px);align-items:center}}
+.statement-portrait{margin:0}
+.statement-portrait img{aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:2px;box-shadow:0 24px 60px #4a356633}
+.statement-sign{padding:16px 0 0}
+.sign-name strong{display:block;font:400 1.12rem/1.2 var(--serif)}
+.visit-grid{align-items:start}
+.visit-side{display:flex;flex-direction:column}
+.visit-photo{margin:0;border-radius:2px;overflow:hidden;box-shadow:0 30px 70px #0e1b3166}
+.visit-photo img{aspect-ratio:5/4;height:auto;object-fit:cover}
+.visit-side .visit-sample{position:relative;margin:-64px 0 0 clamp(24px,4vw,56px);background:#1c2a4ff2}
+main img[data-frame="v-hanoi-harold"]{object-position:30% 60%}
+main img[data-frame="v-business"]{object-position:40% 35%}
+main img[data-frame="v-portrait"]{object-position:30% 70%}
+@media (max-width:780px){
+  .statement-inner{grid-template-columns:1fr}
+  .statement-portrait{max-width:420px}
+  .visit-side .visit-sample{margin:-40px 0 0 16px}
+}

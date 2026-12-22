@@ -44,7 +44,7 @@ async function testLayout(browser) {
     assert.equal(dimensions.width, width, "Horizontal overflow at viewport " + width);
     assert.ok(dimensions.hero > 0);
     const frames = await page.locator("img[data-frame]").all();
-    assert.equal(frames.length, 10);
+    assert.equal(frames.length, 12);
     for (const frame of frames) {
       await frame.scrollIntoViewIfNeeded();
       const snapshot = await frame.evaluate(async (img) => {
