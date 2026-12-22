@@ -526,3 +526,20 @@ label .service-detail-label{font-size:inherit;font-weight:inherit;color:inherit}
 .guide-actions .button{margin-top:0}
 .guide-sources{font-size:.85rem;margin-top:34px!important}
 @media (max-width:560px){.guide-glance dl{grid-template-columns:1fr;gap:2px}.guide-glance dd{margin-bottom:10px}.guide-actions .button{width:100%}.guide-author{grid-template-columns:1fr}.guide-author-photo{max-width:240px;margin-inline:auto}}
+
+/* Vietnam travel law page */
+.section-intro p a,.visit-grid .business-copy>p a,.planner-hint a{text-decoration:underline;text-underline-offset:3px}
+.law-split dl{margin-top:0;grid-template-columns:minmax(150px,230px) 1fr;gap:14px 22px}
+.law-table-wrap{margin-top:18px}
+.law-table{width:100%;border-collapse:collapse;font-size:.95rem;color:var(--text)}
+.law-table th,.law-table td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.law-table thead th{color:var(--ink);font-weight:700}
+.law-table tbody th{width:42%;font-weight:400}
+.law-table td:last-child{width:22%;padding-right:0}
+@media (max-width:560px){
+  .law-split dl{grid-template-columns:1fr;gap:2px}
+  .law-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .law-table tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+  .law-table tbody th,.law-table td,.law-table td:last-child{display:block;width:auto;padding:2px 0;border:0}
+  .law-table td:last-child{font-size:.88rem;font-weight:700;color:var(--ink)}
+}
