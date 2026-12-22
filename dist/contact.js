@@ -3,6 +3,6 @@
 window.businessContact = Object.freeze({
   whatsappNumber: "+44 7462 522308",
   instagramHandle: "mhung.ng",
-  facebookUrl: "",
+  facebookUrl: "https://www.facebook.com/harold.nguyn/",
   email: "haroldcontract@gmail.com"
 });
