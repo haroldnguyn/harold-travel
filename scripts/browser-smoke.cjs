@@ -181,7 +181,7 @@ async function testJourneysAndInquiry(browser) {
   const email = await page.getByRole("link", { name: "Open email draft" }).getAttribute("href");
   assert.match(email, /^mailto:haroldcontract@gmail.com\?/);
   assert.match(decodeURIComponent(email), /Business visit and introductions · 12–18 April/);
-  assert.equal(await page.locator("#send-whatsapp").isVisible(), false);
+  assert.match(await page.locator("#send-whatsapp").getAttribute("href"), /^https:\/\/wa.me\/447462522308\?text=/);
   await page.getByRole("button", { name: "Copy inquiry" }).click();
   await page.getByText(/Inquiry copied|Inquiry selected/).waitFor();
   await page.getByRole("button", { name: "Close inquiry" }).click();
