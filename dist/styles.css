@@ -477,3 +477,25 @@ label .service-detail-label{font-size:inherit;font-weight:inherit;color:inherit}
   .buyer-path-image{min-height:196px}
   .buyer-path-copy{padding:18px}
 }
+/* Buyer guide article */
+.guide p+p{margin-top:14px}
+.guide ul{padding-left:1.2em;margin:12px 0 0}
+.guide ul+p{margin-top:14px}
+.guide h3{font-size:1.65rem;margin:24px 0 6px}
+.guide-breadcrumb{font-size:.85rem;color:var(--text);margin-bottom:22px}
+.guide-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.guide-lede{font-size:1.18rem;color:var(--ink)!important}
+.guide-byline{font-size:.9rem;margin-top:16px!important}
+.guide-author-links{font-size:.92rem}
+.guide-figure{margin:30px 0}
+.guide-figure img{border-radius:7px;aspect-ratio:3/2;object-fit:cover}
+.guide-figure figcaption{font-size:.85rem;color:var(--text);margin-top:8px}
+.guide-glance,.guide-cta,.guide-author{margin:34px 0;padding:22px 24px;border-radius:7px;background:var(--mist)}
+.guide-glance h2,.guide-cta h2,.guide-author h2{margin-top:0}
+.guide-glance dl{display:grid;grid-template-columns:minmax(110px,170px) 1fr;gap:8px 18px;margin:12px 0 0}
+.guide-glance dt{font-weight:700}
+.guide-glance dd{margin:0;color:var(--text)}
+.guide-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px!important}
+.guide-actions .button{margin-top:0}
+.guide-sources{font-size:.85rem;margin-top:34px!important}
+@media (max-width:560px){.guide-glance dl{grid-template-columns:1fr;gap:2px}.guide-glance dd{margin-bottom:10px}.guide-actions .button{width:100%}}
