@@ -321,3 +321,121 @@ summary::after{color:var(--accent)}
   .services-grid{grid-template-columns:1fr}
   .services-grid article:nth-child(even){padding-left:0;border-left:0}
 }
+
+/* Sunset palette (Harold, 22 Dec): peach, coral, pink-violet, deep blue and Hạ Long teal, taken from the hero photo */
+:root{
+  --paper:#fbf3ec;--white:#fffaf6;--sand:#f6e3d8;--lilac:#f2eaf3;
+  --ink:#13213a;--ink-2:#1c2f52;--text:#5a5368;--line:#ecd9cf;--mist:#f6e3d8;--dark:#13243f;
+  --accent:#b8452f;--red:#c24e38;--coral:#e07a5f;--violet:#4a3566;--plum:#8b4f9a;--navy:#13243f;--navy-deep:#0e1b31;--teal:#0f3b3e;
+  --champagne:#f6c3a0;--peach:#f6c3a0;--brass:#e0a184;
+  --sunset:linear-gradient(120deg,#d0603f 0%,#c0587a 55%,#8b4f9a 100%);
+  --dusk:linear-gradient(140deg,#13243f 0%,#25305a 48%,#4a3566 78%,#7a4a6a 100%);
+}
+body{color:var(--ink)}
+::selection{background:#f6c3a0;color:var(--ink)}
+h1 em,h2 em,h3 em{background:var(--sunset);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.eyebrow,.eyebrow.accent{color:var(--accent)}
+.eyebrow .rule{background:var(--sunset)}
+.button.primary{background:linear-gradient(120deg,#c24e38,#a3466b);border:0;color:#fff}
+.button.primary:hover{background:linear-gradient(120deg,#a83f2c,#87385a)}
+.button-outline{border-color:var(--ink);color:var(--ink)}
+.button-outline:hover{background:var(--ink);color:#fff}
+.text-button{color:var(--accent);border-bottom-color:#b8452f66}
+
+/* Header */
+.site-header{background:#fbf3ecf2;border-bottom-color:#13213a14}
+.header-cta,.header-cta:hover{background:var(--navy);border-color:var(--navy)}
+
+/* Hero: fade into deep blue, not black */
+.cine-hero{background:var(--navy-deep)}
+.cine-media::after{background:linear-gradient(180deg,#0e1b3199 0%,#0e1b3100 24%),linear-gradient(0deg,#0e1b31 0%,#0e1b31d9 20%,#1b254a66 46%,#1b254a00 70%)}
+.cine-hero h1 em{background:linear-gradient(100deg,#f8c9a6 0%,#f3a99a 45%,#d9a3d0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.door{background:#13213ab8;border-color:#f6c3a033}
+.door:hover,.door:focus-within{background:#1b2a4ee0;border-color:#f6c3a099}
+.door-tag span{color:var(--peach)}
+.door .button.primary{background:linear-gradient(120deg,#d0603f,#b0507a)}
+
+/* Statement on a peach dawn */
+.statement{background:linear-gradient(180deg,#fbf3ec 0%,#f9e7dd 100%)}
+.statement-text em{background:var(--sunset);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sign-mark{border-color:var(--coral);color:var(--plum)}
+.statement-facts{border-top-color:#e8cbbd}
+.statement-facts li+li{border-left-color:#e8cbbd}
+.statement-facts strong{color:var(--navy)}
+
+/* Trips */
+.journeys-section{background:transparent}
+.route-line button[aria-pressed="true"]::before{background:var(--coral);border-color:var(--coral)}
+.route-line button::before{border-color:var(--coral)}
+.filters button{border-color:#e0c3b6}
+.filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.journey-card,.journey-grid[data-filter="all"] .journey-featured{background:var(--navy)}
+.journey-card .photo::after{background:linear-gradient(0deg,#0e1b31f0 0%,#1b254ab3 30%,#2a2a5526 62%,#2a2a5500 80%)}
+.card-region,.card-region span{color:var(--peach)!important}
+
+/* Ninh Bình band */
+.cine-band{background:var(--navy-deep)}
+.cine-band::after{background:linear-gradient(0deg,#0e1b31e0 0%,#25305a73 36%,#25305a00 64%)}
+.cine-band-quote em{background:linear-gradient(100deg,#f8c9a6,#d9a3d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Sourcing on Hạ Long teal */
+.sourcing-section{background:linear-gradient(180deg,#0f3b3e 0%,#0d3236 100%);color:#f3ece6}
+.sourcing-section h2{color:#fff}
+.sourcing-section h2 em{background:linear-gradient(100deg,#f8c9a6,#f3a99a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sourcing-section .eyebrow{color:var(--peach)}
+.sourcing-section .section-intro>p,.sourcing-grid p{color:#cfe0dc}
+.sourcing-grid{border-top-color:#ffffff2e}
+.sourcing-grid article{border-bottom-color:#ffffff2e}
+.sourcing-grid h3{color:#fff}
+.sourcing-grid .icon{color:var(--peach)}
+.sourcing-grid .text-button{color:var(--peach);border-bottom-color:#f6c3a080}
+.sourcing-brief{background:var(--sunset)}
+
+/* Factory visits at dusk */
+.business-section{background:var(--dusk)}
+.business-copy .eyebrow,.business-list .icon,.visit-sample dt,.sample-label{color:var(--peach)!important}
+.business-copy h2 em{background:linear-gradient(100deg,#f8c9a6,#d9a3d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.business-copy>p:not(.eyebrow),.visit-sample dd,.visit-sample p{color:#dcd6ea}
+.business-list li{color:#efeaf6}
+.visit-sample{background:#ffffff0f;border-color:#ffffff24;border-top:2px solid var(--coral);backdrop-filter:blur(6px)}
+
+/* Services on soft lilac */
+.services-section{background:var(--lilac)}
+.services-grid,.services-grid article{border-color:#e0d0e3!important}
+.service-icon{border-color:#c9a3cf!important;color:var(--plum)!important}
+
+/* About */
+.about{background:var(--white)}
+.background-list,.background-list li{border-color:var(--line)}
+.background-list .icon{color:var(--coral)}
+.follow-title{color:var(--accent)}
+.follow-link{border-color:var(--navy);color:var(--navy)}
+.follow-link:hover{background:var(--sunset);border-color:transparent;color:#fff}
+.process,.process>div+div,.quote-preview{border-color:var(--line)}
+.process .icon{color:var(--coral)}
+
+/* Quote request at sunset */
+.plan-section{background:linear-gradient(155deg,#13243f 0%,#2c2f5c 45%,#5b3a6b 75%,#8f4f66 100%)}
+.plan-intro .eyebrow,.plan-intro .text-button{color:var(--peach)}
+.plan-intro h2 em{background:linear-gradient(100deg,#f8c9a6,#d9a3d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan-intro>p:not(.eyebrow){color:#e2dcef}
+.trip-form{box-shadow:0 30px 80px #0e1b3199}
+.trip-form input,.trip-form select,.trip-form textarea,#inquiry-message{border-color:#e0cfc7}
+.faq{background:var(--paper)}
+summary::after{color:var(--coral)}
+.site-footer{background:var(--navy-deep);color:#dcd6ea}
+.site-footer .brand small{color:var(--peach)}
+.tour-highlights li{background:var(--sand)}
+
+/* Nav fits on one line at laptop widths */
+.site-nav a{white-space:nowrap}
+@media (max-width:1240px) and (min-width:781px){
+  .site-nav{gap:18px;letter-spacing:.1em;font-size:.68rem}
+  .header-wrap{gap:14px}
+  .brand small{display:none}
+}
+@media (max-width:960px) and (min-width:781px){
+  .site-nav a[href="#services"]{display:none}
+}
+.sourcing-brief .button.primary{background:var(--white);color:var(--ink)}
+.sourcing-brief .button.primary:hover{background:var(--peach)}
