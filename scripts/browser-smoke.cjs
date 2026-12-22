@@ -61,7 +61,7 @@ async function testLayout(browser) {
       assert.match(snapshot.position, /^\d+(?:\.\d+)?% \d+(?:\.\d+)?%$/);
     }
     if (width === 390) {
-      assert.match(await page.locator(".hero-image").evaluate(img => img.currentSrc), /ha-long-small\.webp$/);
+      assert.match(await page.locator(".hero-image").evaluate(img => img.currentSrc), /v-halong-sunset-720\.webp$/);
     }
     if (screenshots && [390, 1440].includes(width)) {
       mkdirSync(screenshots, { recursive: true });
@@ -91,7 +91,7 @@ async function testLayout(browser) {
   await retina.goto(fixture);
   const hero = retina.locator(".hero-image");
   await hero.evaluate(img => img.decode());
-  assert.match(await hero.evaluate(img => img.currentSrc), /ha-long\.webp$/);
+  assert.match(await hero.evaluate(img => img.currentSrc), /v-halong-sunset-1600\.webp$/);
   await retina.close();
 }
 
@@ -216,8 +216,14 @@ async function testContactAndNoScript(browser) {
     });
   });
   await page.goto(fixture);
-  assert.equal(await page.getByRole("link", { name: "Facebook" }).getAttribute("href"), "https://www.facebook.com/test.vietnam");
-  assert.equal(await page.getByRole("link", { name: "Instagram" }).first().getAttribute("href"), "https://www.instagram.com/test.vietnam/");
+  for (const href of await page.locator('a[data-channel="facebook"]').evaluateAll(links => links.map(link => link.getAttribute("href")))) {
+    assert.equal(href, "https://www.facebook.com/test.vietnam");
+  }
+  for (const href of await page.locator('a[data-channel="instagram"]').evaluateAll(links => links.map(link => link.getAttribute("href")))) {
+    assert.equal(href, "https://www.instagram.com/test.vietnam/");
+  }
+  assert.equal(await page.getByRole("link", { name: "Harold on Instagram" }).isVisible(), true);
+  assert.equal(await page.getByRole("link", { name: "Instagram @mhung.ng" }).isVisible(), true);
   await page.getByRole("textbox", { name: "Your name" }).fill("Sample traveler");
   await page.locator('[name="service"]').selectOption("Private guide");
   await page.getByRole("button", { name: "Review my inquiry" }).click();

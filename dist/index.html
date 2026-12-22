@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d4b45">
+  <meta name="theme-color" content="#17130f">
   <meta name="description" content="Private trips in Northern Vietnam and Vietnam sourcing with Hanoi-based Harold Nguyen. Plan Hanoi, Ninh Bình, Hạ Long and Sa Pa, or find suppliers and visit factories.">
   <meta property="og:title" content="Harold Let’s Go | Private Vietnam Trips &amp; Vietnam Sourcing">
   <meta property="og:description" content="Private trips in Northern Vietnam, plus product sourcing and factory visits, planned by a Hanoi-based local.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Harold Let’s Go">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:image" content="https://trip.haroldbusiness.com/assets/sourcing-hanoi.webp">
-  <meta property="og:image:alt" content="Hanoi’s skyline at sunset">
+  <meta property="og:image" content="https://trip.haroldbusiness.com/assets/v-halong-sunset-1600.webp">
+  <meta property="og:image:alt" content="Sunset over the limestone islands of Hạ Long Bay">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://trip.haroldbusiness.com/">
   <link rel="icon" type="image/png" href="assets/mark.png">
-  <link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/v-halong-sunset-1600.webp" imagesrcset="assets/v-halong-sunset-720.webp 720w, assets/v-halong-sunset-1600.webp 1600w, assets/v-halong-sunset-2560.webp 2560w" imagesizes="100vw">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="image-framing.css">
   <link rel="stylesheet" href="theme.css">
   <script src="contact.js" defer></script>
   <script src="app.js" defer></script>
@@ -62,13 +62,12 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
   <a href="#main" class="skip-link">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-wrap">
       <a class="brand" href="#" aria-label="Harold Let’s Go home">
-        <span class="brand-mark" aria-hidden="true"><i></i></span>
-        <span><strong>Harold Let’s Go</strong><small>VIETNAM TRIPS &amp; SOURCING</small></span>
+        <span><strong>Harold <em>Let’s Go</em></strong><small>Vietnam trips &amp; sourcing</small></span>
       </a>
       <button class="menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span class="icon" aria-hidden="true">menu</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -77,52 +76,63 @@
         <a href="#visit-plan">Factory visits</a>
         <a href="#services">Logistics</a>
         <a href="#about">Meet Harold</a>
+        <span class="nav-social"><a href="https://www.instagram.com/mhung.ng/" data-channel="instagram" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/harold.nguyn/" data-channel="facebook" target="_blank" rel="noopener">Facebook</a></span>
       </nav>
+      <div class="header-social">
+        <a class="social-link" href="https://www.instagram.com/mhung.ng/" data-channel="instagram" target="_blank" rel="noopener" aria-label="Harold on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" class="social-icon"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg></a>
+        <a class="social-link" href="https://www.facebook.com/harold.nguyn/" data-channel="facebook" target="_blank" rel="noopener" aria-label="Harold on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" class="social-icon"><path fill="currentColor" d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.7v3h2.6V21h3.1z"/></svg></a>
+      </div>
       <a class="header-chat" href="#plan" data-channel="whatsapp" target="_blank" rel="noopener" hidden aria-label="Chat with Harold on WhatsApp"><span class="icon" aria-hidden="true">chat</span><span class="header-chat-label">WhatsApp</span></a>
       <a class="button header-cta" href="#plan" data-service="Remote product sourcing">Get a quote</a>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero split-hero" aria-labelledby="hero-heading">
-      <div class="split-head">
-        <div class="wrap split-head-inner">
-          <h1 id="hero-heading">One Hanoi local. <span>Two ways into Vietnam.</span></h1>
-          <p class="split-note">Private trips across the north, or suppliers and factory floors. Same person plans both, from first message to the day you fly home.</p>
-        </div>
+    <section class="hero cine-hero" aria-labelledby="hero-heading">
+      <div class="cine-media">
+        <img class="hero-image cine-image" data-frame="v-hero" src="assets/v-halong-sunset-1600.webp" srcset="assets/v-halong-sunset-720.webp 720w, assets/v-halong-sunset-1600.webp 1600w, assets/v-halong-sunset-2560.webp 2560w" sizes="100vw" width="2560" height="1631" fetchpriority="high" alt="Sunset over the limestone islands and boats of Hạ Long Bay">
       </div>
-      <div class="split">
-        <article class="split-panel panel-travel" aria-labelledby="panel-travel-title">
-          <img class="hero-image split-image" data-frame="split-travel" src="assets/ha-long.webp" srcset="assets/ha-long-small.webp 559w, assets/ha-long.webp 960w" sizes="(max-width: 780px) 100vw, 50vw" width="960" height="640" fetchpriority="high" alt="Limestone islands and boats in Hạ Long Bay">
-          <div class="panel-copy">
-            <p class="panel-tag"><span class="icon" aria-hidden="true">explore</span> Travel</p>
-            <h2 id="panel-travel-title">Private trips in the north</h2>
+      <div class="wrap cine-inner">
+        <div class="cine-copy">
+          <p class="cine-kicker"><span class="kicker-line" aria-hidden="true"></span>Private trips &amp; sourcing · Based in Hà Nội</p>
+          <h1 id="hero-heading">Vietnam, opened by <em>someone who lives here.</em></h1>
+          <p class="cine-note">Private journeys through the north, or suppliers and factory floors. One Hanoi local plans both, from the first message to the day you fly home.</p>
+        </div>
+        <div class="doors">
+          <article class="door door-travel" aria-labelledby="door-travel-title">
+            <p class="door-tag"><span>01</span>Travel</p>
+            <h2 id="door-travel-title">Private trips in the north</h2>
             <p>Old Quarter food walks, sampans in Ninh Bình, a night on Hạ Long Bay, rice terraces in Sa Pa.</p>
-            <div class="path-actions">
+            <div class="door-actions">
               <a class="button primary" href="#journeys">See private trips</a>
               <a class="text-button light" href="#plan" data-service="Custom private trip">Plan my own trip</a>
             </div>
-          </div>
-        </article>
-        <article class="split-panel panel-business" aria-labelledby="panel-business-title">
-          <img class="split-image" data-frame="split-business" src="assets/haiphong-terminal.webp" srcset="assets/haiphong-terminal-small.webp 559w, assets/haiphong-terminal.webp 1320w" sizes="(max-width: 780px) 100vw, 50vw" width="1320" height="880" alt="A container ship alongside cranes at Hải Phòng International Container Terminal">
-          <div class="panel-copy">
-            <p class="panel-tag"><span class="icon" aria-hidden="true">work</span> Business</p>
-            <h2 id="panel-business-title">Sourcing &amp; factory visits</h2>
+          </article>
+          <article class="door door-business" aria-labelledby="door-business-title">
+            <p class="door-tag"><span>02</span>Business</p>
+            <h2 id="door-business-title">Sourcing &amp; factory visits</h2>
             <p>Find suppliers, compare quotes, check samples and walk the factory floor with someone who speaks both sides.</p>
-            <div class="path-actions">
-              <a class="button button-ink" href="#plan" data-service="Remote product sourcing">Share my product list</a>
-              <a class="text-button dark" href="#plan" data-service="Business visit and introductions">Plan a factory visit</a>
+            <div class="door-actions">
+              <a class="button button-paper" href="#plan" data-service="Remote product sourcing">Share my product list</a>
+              <a class="text-button light" href="#plan" data-service="Business visit and introductions">Plan a factory visit</a>
             </div>
-          </div>
-        </article>
-      </div>
-      <div class="proof-strip">
-        <div class="wrap proof-inner">
-          <p><span class="icon" aria-hidden="true">location_on</span> Based in Hanoi, near West Lake</p>
-          <p><span class="icon" aria-hidden="true">chat</span> Replies in English and Vietnamese</p>
-          <p><span class="icon" aria-hidden="true">event_available</span> Written quote before anything is booked</p>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section class="statement" aria-label="How Harold works">
+      <div class="wrap statement-inner">
+        <p class="statement-text">Vietnam is easy to see from a tour bus or a supplier’s brochure. I’d rather show you <em>the version locals know</em>: the right table, the right workshop and the right person to ask.</p>
+        <div class="statement-sign">
+          <span class="sign-mark" aria-hidden="true">H</span>
+          <p><strong>Harold Nguyen</strong><span>Founder · Hà Nội</span></p>
+        </div>
+        <ul class="statement-facts">
+          <li><strong>Hà Nội</strong><span>Based near West Lake</span></li>
+          <li><strong>EN · VI</strong><span>Replies in English and Vietnamese</span></li>
+          <li><strong>Written</strong><span>Quote before anything is booked</span></li>
+        </ul>
       </div>
     </section>
 
@@ -166,30 +176,38 @@
       </div>
       <div class="journey-grid" data-filter="all">
         <article class="journey-card journey-featured" data-length="multi" data-regions="hanoi ninh-binh ha-long">
-          <div class="photo"><img data-frame="ha-long" src="assets/ha-long.webp" srcset="assets/ha-long-small.webp 559w, assets/ha-long.webp 960w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 780px) 50vw, 55vw" width="960" height="640" loading="lazy" decoding="async" alt="Limestone islands and boats in Hạ Long Bay"><span>3 DAYS</span></div>
+          <div class="photo"><img data-frame="v-junk" src="assets/v-halong-junk-1400.webp" srcset="assets/v-halong-junk-800.webp 800w, assets/v-halong-junk-1400.webp 1400w" sizes="100vw" width="1400" height="931" loading="lazy" decoding="async" alt="A traditional junk boat among the limestone islands of Hạ Long Bay"><span>3 DAYS</span></div>
           <div class="card-copy">
-            <p class="card-region route-line">Hanoi <span aria-hidden="true">·</span> Ninh Bình <span aria-hidden="true">·</span> Hạ Long</p>
+            <p class="card-region">Hanoi <span aria-hidden="true">·</span> Ninh Bình <span aria-hidden="true">·</span> Hạ Long</p>
             <h3>City, Country &amp; Bay</h3>
             <p>Make three days count with a stroll through Hanoi, a night near the rice fields and a cruise among Hạ Long’s limestone islands.</p>
             <button class="text-button" type="button" data-tour="north-loop" aria-label="View itinerary for City, Country &amp; Bay">View itinerary</button>
           </div>
         </article>
         <article class="journey-card" data-length="short" data-regions="hanoi">
-          <div class="photo"><img data-frame="food" src="assets/food.webp" srcset="assets/food-small.webp 480w, assets/food.webp 900w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 1119px) 50vw, 25vw" width="900" height="676" loading="lazy" decoding="async" alt="Bún chả with grilled pork, rice noodles and fresh herbs"><span>3–4 HOURS</span></div>
+          <div class="photo"><img data-frame="v-pho" src="assets/v-hanoi-pho-1400.webp" srcset="assets/v-hanoi-pho-800.webp 800w, assets/v-hanoi-pho-1400.webp 1400w" sizes="(max-width: 780px) 100vw, 50vw" width="1400" height="934" loading="lazy" decoding="async" alt="A bowl of phở with beef, rice noodles, herbs and chilli"><span>3–4 HOURS</span></div>
           <div class="card-copy"><p class="card-region">HÀ NỘI · FOOD WALK</p><h3>A Taste of Hanoi</h3><p>Follow the Old Quarter’s side streets for bún chả, market snacks and Vietnamese coffee.</p><button class="text-button" type="button" data-tour="food" aria-label="View itinerary for A Taste of Hanoi">View itinerary</button></div>
         </article>
         <article class="journey-card" data-length="short multi" data-regions="ninh-binh">
-          <div class="photo"><img data-frame="ninh-binh" src="assets/ninh-binh.webp" srcset="assets/ninh-binh-small.webp 480w, assets/ninh-binh.webp 960w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 1119px) 50vw, 25vw" width="960" height="641" loading="lazy" decoding="async" alt="Sampan boats surrounded by green limestone hills in Tràng An"><span>1 OR 3 DAYS</span></div>
+          <div class="photo"><img data-frame="v-ninh" src="assets/v-ninhbinh-boat-1400.webp" srcset="assets/v-ninhbinh-boat-800.webp 800w, assets/v-ninhbinh-boat-1400.webp 1400w" sizes="(max-width: 780px) 100vw, 50vw" width="1400" height="934" loading="lazy" decoding="async" alt="A sampan on the river below green limestone peaks and a pagoda in Ninh Bình"><span>1 OR 3 DAYS</span></div>
           <div class="card-copy"><p class="card-region">NINH BÌNH · COUNTRYSIDE</p><h3>Rivers &amp; Rice Fields</h3><p>Take a sampan through Tràng An and make time for ancient Hoa Lư or the views from Hang Múa.</p><button class="text-button" type="button" data-tour="ninh-binh" aria-label="View itinerary for Rivers &amp; Rice Fields">View itinerary</button></div>
         </article>
         <article class="journey-card" data-length="multi" data-regions="hanoi">
-          <div class="photo"><img data-frame="hanoi" src="assets/hanoi.webp" srcset="assets/hanoi-small.webp 480w, assets/hanoi.webp 960w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 1119px) 50vw, 25vw" width="960" height="641" loading="lazy" decoding="async" alt="A street vendor in Hanoi’s Old Quarter"><span>3 DAYS · 2 NIGHTS</span></div>
+          <div class="photo"><img data-frame="v-bridge" src="assets/v-hanoi-bridge-1400.webp" srcset="assets/v-hanoi-bridge-800.webp 800w, assets/v-hanoi-bridge-1400.webp 1400w" sizes="(max-width: 780px) 100vw, 50vw" width="1400" height="1050" loading="lazy" decoding="async" alt="A red wooden bridge over Hoàn Kiếm Lake in the morning mist"><span>3 DAYS · 2 NIGHTS</span></div>
           <div class="card-copy"><p class="card-region">HÀ NỘI · CULTURE &amp; CRAFT</p><h3>Hanoi, In Detail</h3><p>Try a pottery workshop in Bát Tràng, then linger over egg coffee after a day of lakes, markets and historic sites.</p><button class="text-button" type="button" data-tour="hanoi" aria-label="View itinerary for Hanoi, In Detail">View itinerary</button></div>
         </article>
         <article class="journey-card" data-length="multi" data-regions="hanoi sa-pa ninh-binh ha-long">
-          <div class="photo"><img data-frame="sa-pa" src="assets/sa-pa.webp" srcset="assets/sa-pa-small.webp 480w, assets/sa-pa.webp 920w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 1119px) 50vw, 25vw" width="920" height="690" loading="lazy" decoding="async" alt="Rice terraces on a hillside near Sa Pa"><span>10 DAYS</span></div>
+          <div class="photo"><img data-frame="v-sapa" src="assets/v-sapa-terraces-1400.webp" srcset="assets/v-sapa-terraces-800.webp 800w, assets/v-sapa-terraces-1400.webp 1400w" sizes="(max-width: 780px) 100vw, 50vw" width="1400" height="874" loading="lazy" decoding="async" alt="Golden rice terraces in a valley near Sa Pa at sunset"><span>10 DAYS</span></div>
           <div class="card-copy"><p class="card-region">NORTHERN VIETNAM · GRAND ROUTE</p><h3>Northern Vietnam, Slowly</h3><p>Make time for a Sa Pa valley walk, a pause in Tam Cốc and an overnight cruise toward Lan Hạ Bay.</p><button class="text-button" type="button" data-tour="ten-days" aria-label="View itinerary for Northern Vietnam, Slowly">View itinerary</button></div>
         </article>
+      </div>
+    </section>
+
+    <section class="cine-band" aria-label="Ninh Bình">
+      <img data-frame="v-band" src="assets/v-ninhbinh-cave-2400.webp" srcset="assets/v-ninhbinh-cave-1200.webp 1200w, assets/v-ninhbinh-cave-2400.webp 2400w" sizes="100vw" width="2400" height="1600" loading="lazy" decoding="async" alt="A rower guiding a small boat out of a limestone cave in Ninh Bình">
+      <div class="wrap cine-band-copy">
+        <p class="cine-band-quote">Slow down <em>where the river does.</em></p>
+        <p class="cine-band-caption">Ninh Bình, two hours south of Hà Nội</p>
       </div>
     </section>
 
@@ -323,23 +341,32 @@
       </div>
     </section>
 
-    <section id="about" class="section wrap about">
-      <div class="about-intro">
-        <p class="eyebrow accent"><span class="rule"></span> MEET YOUR PLANNER</p>
-        <h2>I’m Harold. <em>Let’s go.</em></h2>
-        <p>I’m based in Ngoại Giao Đoàn, near Hanoi’s West Lake. Tell me what you want to see, taste or buy in Vietnam. I’ll plan the trip, or coordinate the supplier conversations and visits, within the scope we agree.</p>
-        <ul class="background-list" aria-label="Harold's background">
-          <li><span class="icon" aria-hidden="true">explore</span><span>Master’s degree studied abroad</span></li>
-          <li><span class="icon" aria-hidden="true">work</span><span>International clients in real estate, timber import–export, food and restaurants, and consumer goods</span></li>
-          <li><span class="icon" aria-hidden="true">chat</span><span>Works in English and Vietnamese</span></li>
-        </ul>
-        <p class="founder-byline"><strong>Harold Nguyen</strong><span>Founder, Hanoi-based trip planner and sourcing contact</span></p>
-        <figure class="local-view">
-          <img data-frame="hanoi-lake" src="assets/hanoi-lake.webp" srcset="assets/hanoi-lake-small.webp 559w, assets/hanoi-lake.webp 1320w" sizes="(max-width: 780px) calc(100vw - 44px), 48vw" alt="The sun setting through tree branches at Hoàn Kiếm Lake in Hanoi" width="1320" height="880" loading="lazy" decoding="async">
-          <figcaption>Hoàn Kiếm Lake, Hanoi</figcaption>
+    <section id="about" class="section about">
+      <div class="wrap about-grid">
+        <figure class="portrait">
+          <img data-frame="v-portrait" src="assets/harold-stadium-1100.webp" srcset="assets/harold-stadium-600.webp 600w, assets/harold-stadium-1100.webp 1100w" sizes="(max-width: 780px) calc(100vw - 40px), 40vw" width="1100" height="1374" loading="lazy" decoding="async" alt="Harold Nguyen standing in the stands of a football stadium in Manchester">
+          <figcaption>Harold in Manchester, UK</figcaption>
         </figure>
+        <div class="about-intro">
+          <p class="eyebrow accent"><span class="rule"></span> MEET YOUR PLANNER</p>
+          <h2>I’m Harold. <em>Let’s go.</em></h2>
+          <p>I’m based in Ngoại Giao Đoàn, near Hanoi’s West Lake. Tell me what you want to see, taste or buy in Vietnam. I’ll plan the trip, or coordinate the supplier conversations and visits, within the scope we agree.</p>
+          <ul class="background-list" aria-label="Harold's background">
+            <li><span class="icon" aria-hidden="true">explore</span><span>Master’s degree studied abroad, in the UK</span></li>
+            <li><span class="icon" aria-hidden="true">work</span><span>International clients in real estate, timber import–export, food and restaurants, and consumer goods</span></li>
+            <li><span class="icon" aria-hidden="true">chat</span><span>Works in English and Vietnamese</span></li>
+          </ul>
+          <div class="follow" aria-label="Follow Harold">
+            <p class="follow-title">Follow Harold</p>
+            <div class="follow-links">
+              <a class="follow-link" href="https://www.instagram.com/mhung.ng/" data-channel="instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="social-icon"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg><span><strong>Instagram</strong>@mhung.ng</span></a>
+              <a class="follow-link" href="https://www.facebook.com/harold.nguyn/" data-channel="facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="social-icon"><path fill="currentColor" d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.7v3h2.6V21h3.1z"/></svg><span><strong>Facebook</strong>Harold Nguyen</span></a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="process">
+      <div class="wrap">
+        <div class="process">
         <div><span class="icon" aria-hidden="true">chat</span><div><h3>Send a trip idea or product brief</h3><p>Share your dates, group and interests, or the specifications, quantities and decisions you need to make.</p></div></div>
         <div><span class="icon" aria-hidden="true">map</span><div><h3>Review scope and on-the-ground costs</h3><p>See the work I’ll coordinate, the deliverables and the costs to be quoted by suppliers or other providers.</p></div></div>
         <div><span class="icon" aria-hidden="true">event_available</span><div><h3>Approve the next steps</h3><p>Authorize research, a sample check or travel arrangements after you review the written quote and any provider terms.</p></div></div>
@@ -348,6 +375,7 @@
           <ul><li>Scope, deliverables and coordination fee</li><li>Supplier, inspection, freight and other third-party charges</li><li>Approval points, timing and change terms</li></ul>
           <a href="#questions" class="text-button">Read booking questions</a>
         </aside>
+      </div>
       </div>
     </section>
 
@@ -360,6 +388,7 @@
           <div class="contact-links">
             <a hidden data-channel="whatsapp" class="text-button" target="_blank" rel="noopener">WhatsApp</a>
             <a hidden data-channel="instagram" class="text-button" target="_blank" rel="noopener">Instagram</a>
+            <a hidden data-channel="facebook" class="text-button" target="_blank" rel="noopener">Facebook</a>
             <a hidden data-channel="email" class="text-button">Email Harold</a>
           </div>
         </div>
@@ -438,7 +467,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-top">
-      <a class="brand" href="#" aria-label="Harold Let’s Go home"><span class="brand-mark" aria-hidden="true"><i></i></span><span><strong>Harold Let’s Go</strong><small>VIETNAM SOURCING &amp; VISITS</small></span></a>
+      <a class="brand" href="#" aria-label="Harold Let’s Go home"><span><strong>Harold <em>Let’s Go</em></strong><small>Vietnam trips &amp; sourcing</small></span></a>
       <p class="footer-location">Based near West Lake<br>Hanoi, Vietnam</p>
       <nav aria-label="Footer navigation"><a href="#journeys">Private trips</a><a href="#business">Sourcing</a><a href="#visit-plan">Factory visits</a><a href="#questions">Questions</a><a href="hanoi-business-trip-guide.html">Buyer trip guide</a></nav>
     </div>

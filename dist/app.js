@@ -377,3 +377,25 @@ function markCurrentNavigation(section) {
 
 window.addEventListener("hashchange", updateNavigationLocation);
 updateNavigationLocation();
+
+// Header turns solid once the page scrolls past the top of the hero.
+const siteHeader = document.querySelector(".site-header");
+if (document.body.classList.contains("home") && siteHeader) {
+  const setHeaderState = () => siteHeader.classList.toggle("is-solid", window.scrollY > 24);
+  window.addEventListener("scroll", setHeaderState, { passive: true });
+  setHeaderState();
+}
+
+// Gentle reveal of sections as they come into view, unless the visitor prefers less motion.
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const revealItems = document.querySelectorAll(".statement-text, .statement-facts li, .section-intro, .journey-card, .buyer-path, .sourcing-grid article, .cine-band-copy, .portrait, .about-intro, .services-grid article");
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      revealObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  document.documentElement.classList.add("reveal-ready");
+  revealItems.forEach((item) => revealObserver.observe(item));
+}
