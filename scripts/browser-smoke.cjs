@@ -44,7 +44,7 @@ async function testLayout(browser) {
     assert.equal(dimensions.width, width, "Horizontal overflow at viewport " + width);
     assert.ok(dimensions.hero > 0);
     const frames = await page.locator("img[data-frame]").all();
-    assert.equal(frames.length, 9);
+    assert.equal(frames.length, 10);
     for (const frame of frames) {
       await frame.scrollIntoViewIfNeeded();
       const snapshot = await frame.evaluate(async (img) => {
@@ -61,7 +61,7 @@ async function testLayout(browser) {
       assert.match(snapshot.position, /^\d+(?:\.\d+)?% \d+(?:\.\d+)?%$/);
     }
     if (width === 390) {
-      assert.match(await page.locator(".hero-image").evaluate(img => img.currentSrc), /sourcing-hanoi-phone-small\.webp$/);
+      assert.match(await page.locator(".hero-image").evaluate(img => img.currentSrc), /ha-long-small\.webp$/);
     }
     if (screenshots && [390, 1440].includes(width)) {
       mkdirSync(screenshots, { recursive: true });
@@ -91,7 +91,7 @@ async function testLayout(browser) {
   await retina.goto(fixture);
   const hero = retina.locator(".hero-image");
   await hero.evaluate(img => img.decode());
-  assert.match(await hero.evaluate(img => img.currentSrc), /sourcing-hanoi-phone\.webp$/);
+  assert.match(await hero.evaluate(img => img.currentSrc), /ha-long\.webp$/);
   await retina.close();
 }
 
@@ -138,6 +138,12 @@ async function testJourneysAndInquiry(browser) {
   await page.getByRole("button", { name: "Multi-day", exact: true }).click();
   assert.equal(await page.locator(".journey-card:visible").count(), 4);
   await page.getByRole("button", { name: "All journeys" }).click();
+  await page.locator('.route-line [data-stop="sa-pa"]').click();
+  assert.equal(await page.getByLabel("Destination", { exact: true }).inputValue(), "sa-pa");
+  assert.equal(await page.locator(".journey-card:visible").count(), 1);
+  assert.equal(await page.locator('.route-line [data-stop="sa-pa"]').getAttribute("aria-pressed"), "true");
+  await page.locator('.route-line [data-stop="all"]').click();
+  assert.equal(await page.locator(".journey-card:visible").count(), 5);
 
   const expected = [
     ["A Taste of Hanoi", "food", 3], ["Rivers & Rice Fields", "ninh-binh", 4],

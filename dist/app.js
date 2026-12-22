@@ -137,8 +137,11 @@ const cards = journeyGrid.querySelectorAll(".journey-card");
 const regionFilter = document.getElementById("region-filter");
 let durationFilter = "all";
 
+const routeStops = document.querySelectorAll(".route-line [data-stop]");
+
 function filterJourneys() {
   journeyGrid.dataset.filter = durationFilter;
+  routeStops.forEach((stop) => stop.setAttribute("aria-pressed", String(stop.dataset.stop === regionFilter.value)));
   let visibleCount = 0;
   cards.forEach((card) => {
     const matchesDuration = durationFilter === "all" || card.dataset.length.split(" ").includes(durationFilter);
@@ -159,6 +162,12 @@ filters.forEach((button) => {
   });
 });
 regionFilter.addEventListener("change", filterJourneys);
+routeStops.forEach((stop) => {
+  stop.addEventListener("click", () => {
+    regionFilter.value = stop.dataset.stop;
+    filterJourneys();
+  });
+});
 document.getElementById("reset-filters").addEventListener("click", () => {
   regionFilter.value = "all";
   filters[0].click();

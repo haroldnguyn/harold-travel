@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7ef">
+  <meta name="theme-color" content="#0d4b45">
   <meta name="description" content="Private trips in Northern Vietnam and Vietnam sourcing with Hanoi-based Harold Nguyen. Plan Hanoi, Ninh Bình, Hạ Long and Sa Pa, or find suppliers and visit factories.">
   <meta property="og:title" content="Harold Let’s Go | Private Vietnam Trips &amp; Vietnam Sourcing">
   <meta property="og:description" content="Private trips in Northern Vietnam, plus product sourcing and factory visits, planned by a Hanoi-based local.">
@@ -15,9 +15,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://trip.haroldbusiness.com/">
   <link rel="icon" type="image/png" href="assets/mark.png">
-  <link rel="preload" href="assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="image-framing.css">
+  <link rel="stylesheet" href="theme.css">
   <script src="contact.js" defer></script>
   <script src="app.js" defer></script>
   <title>Harold Let’s Go | Private Vietnam Trips &amp; Vietnam Sourcing</title>
@@ -38,43 +39,51 @@
         <a href="#services">Logistics</a>
         <a href="#about">Meet Harold</a>
       </nav>
+      <a class="header-chat" href="#plan" data-channel="whatsapp" target="_blank" rel="noopener" hidden aria-label="Chat with Harold on WhatsApp"><span class="icon" aria-hidden="true">chat</span><span class="header-chat-label">WhatsApp</span></a>
       <a class="button header-cta" href="#plan" data-service="Remote product sourcing">Get a quote</a>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero sourcing-hero" aria-labelledby="hero-heading">
-      <picture>
-        <source media="(max-width: 720px)" srcset="assets/sourcing-hanoi-phone-small.webp 480w, assets/sourcing-hanoi-phone.webp 760w" sizes="100vw">
-        <img class="hero-image" data-frame="hanoi-hero" src="assets/sourcing-hanoi.webp" srcset="assets/sourcing-hanoi-small.webp 1280w, assets/sourcing-hanoi.webp 1920w" sizes="100vw" width="1920" height="960" fetchpriority="high" alt="The rooftops and skyline of Hanoi at sunset">
-      </picture>
-      <div class="wrap hero-wrap">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="rule"></span> PRIVATE TRIPS AND BUSINESS SUPPORT FROM HANOI</p>
-          <h1 id="hero-heading">Vietnam,<br><em>with a local plan.</em></h1>
-          <p class="hero-description">Harold Nguyen plans private trips across Northern Vietnam and helps buyers find suppliers and visit factories. Pick the path that fits you.</p>
-          <div class="path-choice" aria-label="Choose travel or business">
-            <article class="path-card path-travel">
-              <p class="path-label"><span class="icon" aria-hidden="true">explore</span> Travel</p>
-              <h2>Private trips</h2>
-              <p>Hanoi food walks, Ninh Bình, Hạ Long Bay and Sa Pa, paced around you.</p>
-              <div class="path-actions">
-                <a class="button primary" href="#journeys">See private trips</a>
-                <a class="text-button light" href="#plan" data-service="Custom private trip">Plan my own trip</a>
-              </div>
-            </article>
-            <article class="path-card path-business">
-              <p class="path-label"><span class="icon" aria-hidden="true">work</span> Business</p>
-              <h2>Sourcing &amp; factory visits</h2>
-              <p>Find suppliers, check samples, coordinate freight and meet the makers.</p>
-              <div class="path-actions">
-                <a class="button button-light" href="#plan" data-service="Remote product sourcing">Share my product list</a>
-                <a class="text-button light" href="#plan" data-service="Business visit and introductions">Plan a factory visit</a>
-              </div>
-            </article>
-          </div>
+    <section class="hero split-hero" aria-labelledby="hero-heading">
+      <div class="split-head">
+        <div class="wrap split-head-inner">
+          <h1 id="hero-heading">One Hanoi local. <span>Two ways into Vietnam.</span></h1>
+          <p class="split-note">Private trips across the north, or suppliers and factory floors. Same person plans both, from first message to the day you fly home.</p>
         </div>
-        <p class="hero-location"><span class="icon" aria-hidden="true">location_on</span><span>Hanoi, Vietnam</span></p>
+      </div>
+      <div class="split">
+        <article class="split-panel panel-travel" aria-labelledby="panel-travel-title">
+          <img class="hero-image split-image" data-frame="split-travel" src="assets/ha-long.webp" srcset="assets/ha-long-small.webp 559w, assets/ha-long.webp 960w" sizes="(max-width: 780px) 100vw, 50vw" width="960" height="640" fetchpriority="high" alt="Limestone islands and boats in Hạ Long Bay">
+          <div class="panel-copy">
+            <p class="panel-tag"><span class="icon" aria-hidden="true">explore</span> Travel</p>
+            <h2 id="panel-travel-title">Private trips in the north</h2>
+            <p>Old Quarter food walks, sampans in Ninh Bình, a night on Hạ Long Bay, rice terraces in Sa Pa.</p>
+            <div class="path-actions">
+              <a class="button primary" href="#journeys">See private trips</a>
+              <a class="text-button light" href="#plan" data-service="Custom private trip">Plan my own trip</a>
+            </div>
+          </div>
+        </article>
+        <article class="split-panel panel-business" aria-labelledby="panel-business-title">
+          <img class="split-image" data-frame="split-business" src="assets/haiphong-terminal.webp" srcset="assets/haiphong-terminal-small.webp 559w, assets/haiphong-terminal.webp 1320w" sizes="(max-width: 780px) 100vw, 50vw" width="1320" height="880" alt="A container ship alongside cranes at Hải Phòng International Container Terminal">
+          <div class="panel-copy">
+            <p class="panel-tag"><span class="icon" aria-hidden="true">work</span> Business</p>
+            <h2 id="panel-business-title">Sourcing &amp; factory visits</h2>
+            <p>Find suppliers, compare quotes, check samples and walk the factory floor with someone who speaks both sides.</p>
+            <div class="path-actions">
+              <a class="button button-ink" href="#plan" data-service="Remote product sourcing">Share my product list</a>
+              <a class="text-button dark" href="#plan" data-service="Business visit and introductions">Plan a factory visit</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="proof-strip">
+        <div class="wrap proof-inner">
+          <p><span class="icon" aria-hidden="true">location_on</span> Based in Hanoi, near West Lake</p>
+          <p><span class="icon" aria-hidden="true">chat</span> Replies in English and Vietnamese</p>
+          <p><span class="icon" aria-hidden="true">event_available</span> Written quote before anything is booked</p>
+        </div>
       </div>
     </section>
 
@@ -85,6 +94,13 @@
           <h2>Northern Vietnam, <em>your way.</em></h2>
         </div>
         <p>Start from a sample itinerary, then shape it with Harold: food walks, rice fields, bay cruises and mountain treks. Every trip is private and quoted in writing.</p>
+      </div>
+      <div class="route-line" role="group" aria-label="Pick a stop on the route">
+        <button type="button" data-stop="all" aria-pressed="true"><span>Whole route</span></button>
+        <button type="button" data-stop="hanoi" aria-pressed="false"><span>Hà Nội</span></button>
+        <button type="button" data-stop="ninh-binh" aria-pressed="false"><span>Ninh Bình</span></button>
+        <button type="button" data-stop="ha-long" aria-pressed="false"><span>Hạ Long</span></button>
+        <button type="button" data-stop="sa-pa" aria-pressed="false"><span>Sa Pa</span></button>
       </div>
       <div class="journey-controls">
       <div class="filters" role="group" aria-label="Filter journeys by duration">
@@ -273,6 +289,11 @@
         <p class="eyebrow accent"><span class="rule"></span> MEET YOUR PLANNER</p>
         <h2>I’m Harold. <em>Let’s go.</em></h2>
         <p>I’m based in Ngoại Giao Đoàn, near Hanoi’s West Lake. Tell me what you want to see, taste or buy in Vietnam. I’ll plan the trip, or coordinate the supplier conversations and visits, within the scope we agree.</p>
+        <ul class="background-list" aria-label="Harold's background">
+          <li><span class="icon" aria-hidden="true">explore</span><span>Master’s degree studied abroad</span></li>
+          <li><span class="icon" aria-hidden="true">work</span><span>International clients in real estate, timber import–export, food and restaurants, and consumer goods</span></li>
+          <li><span class="icon" aria-hidden="true">chat</span><span>Works in English and Vietnamese</span></li>
+        </ul>
         <p class="founder-byline"><strong>Harold Nguyen</strong><span>Founder, Hanoi-based trip planner and sourcing contact</span></p>
         <figure class="local-view">
           <img data-frame="hanoi-lake" src="assets/hanoi-lake.webp" srcset="assets/hanoi-lake-small.webp 559w, assets/hanoi-lake.webp 1320w" sizes="(max-width: 780px) calc(100vw - 44px), 48vw" alt="The sun setting through tree branches at Hoàn Kiếm Lake in Hanoi" width="1320" height="880" loading="lazy" decoding="async">
