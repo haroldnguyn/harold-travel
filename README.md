@@ -4,7 +4,7 @@ Website tiếng Anh cho dịch vụ tìm nguồn hàng tại Việt Nam, điều
 
 ## Mở dự án
 
-Nếu nhận được tệp Git bundle, chạy lệnh bên dưới trong thư mục chứa tệp. Gói bàn giao có một snapshot Git sạch của bản hiện tại. Website đang chạy trên kho triển khai riêng có lịch sử phát triển.
+Nếu nhận được tệp Git bundle, chạy lệnh bên dưới trong thư mục chứa tệp. Gói bàn giao có một snapshot Git sạch của bản hiện tại.
 
 ```sh
 git clone -b main harold-lets-go.git.bundle harold-lets-go
@@ -36,9 +36,12 @@ Mở `http://localhost:3000`. Lệnh trên dùng cho môi trường phát triể
 | Email, số WhatsApp, Instagram và Facebook | `dist/contact.js` |
 | Chính sách xử lý yêu cầu và quy trình đặt dịch vụ | `dist/privacy.html` |
 | Nguồn ảnh và tài nguyên kèm giấy phép | `dist/credits.html`, `dist/assets/` |
-| Cấu hình triển khai trên ChatGPT Sites | `.openai/hosting.json` |
+| Trang luật du lịch Việt Nam | `dist/vietnam-travel-law.html` |
+| Danh sách trang cho công cụ tìm kiếm | `dist/sitemap.xml`, `dist/robots.txt` |
+| Tự động đưa lên GitHub Pages | `.github/workflows/pages.yml` |
+| Khai báo thư mục `dist/`, dùng trong bước kiểm tra | `.openai/hosting.json` |
 | Kiểm tra ảnh và nhật ký 500 lượt tinh chỉnh diện cắt | `docs/IMAGE-QA.md`, `docs/image-framing-500.csv` |
-| Tài khoản xã hội và kiểm tra trước công bố | `docs/LAUNCH.md` |
+| Vận hành và đưa bản mới lên | `docs/LAUNCH.md` |
 | Quy trình báo giá sourcing và mẫu brief cho khách | `docs/SOURCING-OPERATIONS.md`, `docs/BUYER-BRIEF.md` |
 
 ## Kiểm tra
@@ -56,6 +59,4 @@ App tĩnh không cần cài package để chạy. Bài kiểm tra trình duyệt
 
 ## Triển khai
 
-Website hiện có bản xem riêng trên ChatGPT Sites. Nếu tiếp tục trên Site đó, giữ nguyên `project_id` trong manifest. Nếu chuyển sang một dịch vụ lưu trữ tĩnh khác, đưa nội dung `dist/` lên dịch vụ đó và sửa URL canonical, URL ảnh chia sẻ trong `dist/index.html`. Quyền công khai và tài khoản xã hội do Harold quyết định.
-
-[Website riêng](https://harold-lets-go.humorouslapel128.chatgpt.site) · [Hướng dẫn ra mắt](https://chatgpt.com/space/page_c528ba70332c8191baa73d2c903f0108)
+Website chạy ở https://trip.haroldbusiness.com trên GitHub Pages. Mỗi lần nhánh `main` có thay đổi, `.github/workflows/pages.yml` chạy `scripts/check.py` rồi đưa thư mục `dist/` lên trang thật. Vì vậy chỉ đẩy `main` khi Harold đã duyệt. Các bước, mốc luật cần xem lại và cách quay về bản cũ nằm ở `docs/LAUNCH.md`.

@@ -1,27 +1,44 @@
-# Tài khoản và ra mắt
+# Vận hành và đưa bản mới lên
 
 ## Hiện tại
 
-Bản website được triển khai ở chế độ riêng. Email công khai đã được cấu hình để khách mở bản nháp yêu cầu. Số WhatsApp với mã quốc gia, Facebook Page và Instagram Business cần Harold xác nhận hoặc hoàn tất trong Meta. Website chưa gửi tin tự động và chưa xử lý thanh toán.
+- Website chạy công khai ở https://trip.haroldbusiness.com trên GitHub Pages, bắt buộc HTTPS.
+- Tên miền `haroldbusiness.com` quản lý ở Cloudflare. Bản ghi `trip` trỏ về GitHub Pages và để chế độ DNS only. Bản ghi `edu` thuộc website Harold Edu, không sửa khi làm việc với kho này.
+- Khách gửi yêu cầu bằng email hoặc WhatsApp từ bản nháp trong trình duyệt. Website không lưu yêu cầu, không gửi tin tự động và không nhận thanh toán.
+- Kênh công khai nằm trong `dist/contact.js`: email, WhatsApp, Instagram, Facebook.
+- `dist/sitemap.xml` và `dist/robots.txt` giúp công cụ tìm kiếm thấy đủ các trang.
 
-## Định vị và mẫu brief
+## Đưa bản mới lên
 
-Giới thiệu Harold Let’s Go là đầu mối sourcing tại Hà Nội cho khách mua hàng và đội công tác quốc tế. Dẫn khách vào một trong hai luồng tìm nguồn từ xa hoặc sang Việt Nam gặp nhà cung cấp. Dùng mẫu trong `docs/BUYER-BRIEF.md` và cách báo giá trong `docs/SOURCING-OPERATIONS.md`.
+1. Sửa trên một nhánh riêng. Bản gốc trên máy của Harold và nhánh `main` trên GitHub phải cùng một phiên bản.
+2. Chạy `python3 scripts/check.py`. Nếu thay đổi chạm tới form, bộ lọc hay liên kết, chạy thêm `node scripts/browser-smoke.cjs`.
+3. Xem các phần đã sửa ở cỡ điện thoại và cỡ máy tính.
+4. Gửi Harold xem bản nháp. Chỉ đưa lên khi Harold đồng ý.
+5. Đẩy nhánh `main`. `.github/workflows/pages.yml` chạy kiểm tra rồi đưa thư mục `dist/` lên, thường mất khoảng một phút.
+6. Mở trang thật và xem lại đúng những chỗ đã sửa.
+7. Ghi phiên bản mới vào sổ khôi phục và làm một bản sao lưu đầy đủ trên máy của Harold.
 
-## Kết nối kênh
+Muốn quay lại bản cũ, dùng `git revert` cho thay đổi có lỗi rồi đẩy `main`. Không viết lại lịch sử của `main`.
 
-1. Harold đăng nhập Meta bằng tài khoản Facebook hiện có, tạo Facebook Page cho Harold Let’s Go và chọn danh mục phù hợp. Tạo tài khoản Instagram riêng cho thương hiệu, chuyển sang tài khoản chuyên nghiệp rồi liên kết với Page.
-2. Harold xác nhận số WhatsApp dạng quốc tế và kiểm tra số đang chạy WhatsApp thường hay WhatsApp Business. Dùng bước xác minh do Meta cung cấp. Khi số đã được duyệt để dùng công khai, cập nhật `whatsappNumber` ở `dist/contact.js`. Thêm `instagramHandle` và `facebookUrl` sau khi tạo tài khoản.
-3. Mở website trên điện thoại và máy tính để kiểm tra liên kết. Dùng một tài khoản kiểm tra do Harold kiểm soát để xác nhận nhận và trả lời được yêu cầu. Người kiểm tra có thể dùng nút Copy inquiry để chuẩn bị bản nháp.
-4. Nếu cần WhatsApp Cloud API, dùng Meta quản lý ứng dụng, số kiểm tra, webhook và token. Đăng ký số chính thức và kiểm tra khả năng dùng cùng WhatsApp Business App trước khi chọn chuyển số. Bước này cần cấu hình phía máy chủ cho tự động hóa. Liên kết nhắn tin trên web dùng click-to-chat và có thể hoạt động độc lập.
+## Khi thêm, xóa hoặc đổi tên trang
 
-[Meta Business Suite](https://business.facebook.com/) · [Kết nối Instagram với Facebook](https://www.facebook.com/business/help/898752960195806) · [Kết nối Page với WhatsApp](https://www.facebook.com/business/help/1583303048513172) · [WhatsApp Cloud API](https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started)
+- Cập nhật `dist/sitemap.xml`. `scripts/check.py` báo lỗi nếu sitemap không khớp với các trang trong `dist/`.
+- Đặt ngày `lastmod` theo ngày sửa nội dung.
+- Thêm link vào chân trang của mọi trang nếu khách cần tìm thấy trang mới.
 
-## Trước khi bật công khai
+## Nội dung pháp lý
 
-- Kiểm tra tên pháp nhân, thông tin đại diện, dịch vụ nhận trực tiếp và dịch vụ do bên thứ ba cung cấp. Chỉ đăng thông tin danh tính, liên hệ và giấy phép đã xác minh.
-- Chốt phí sourcing, phí đối tác, loại tiền, quyền phê duyệt đơn, nơi nhận tiền, tiêu chí QC, điều khoản đổi trả và trách nhiệm giao hàng.
-- Mở công khai sau khi Harold duyệt phạm vi, danh tính và kênh liên hệ. Kiểm tra URL mới từ cửa sổ chưa đăng nhập.
-- Đo số yêu cầu có thể báo giá, số báo giá được gửi và số đặt dịch vụ. Dùng phản hồi thực tế để ưu tiên tài liệu, nội dung và lộ trình tiếp theo.
+- Trang `vietnam-travel-law.html` ghi ngày kiểm tra luật, bảng văn bản và nhật ký cập nhật. Khi luật đổi, sửa cả ba chỗ.
+- Trang `privacy.html` có tiếng Anh và tiếng Việt. Sửa hai phần cùng lúc.
+- Công ty có giấy phép lữ hành ký hợp đồng, chạy tour và nhận tiền của khách. Công ty vận tải có giấy phép quyết định giá cước và ký hợp đồng xe. Công ty môi giới lo việc xem và thuê nhà. Câu chữ mới phải giữ đúng ba vai trò này.
+- Tên hộ kinh doanh, địa chỉ, mã số thuế, tên và số giấy phép công ty lữ hành chỉ đăng khi Harold cung cấp và duyệt.
+- Các mốc cần xem lại: 01/02/2027 (Nghị định 444/2026 về phạt trong thương mại điện tử), 28/02/2027 (Nghị quyết 66.18 hết hiệu lực), 01/3/2027 (Luật 51/2026 sửa Luật Du lịch), 01/7/2027 (Luật 27/2026 và luật kinh doanh bất động sản mới).
 
-[Hướng dẫn ra mắt và mẫu nội dung mạng xã hội](https://chatgpt.com/space/page_c528ba70332c8191baa73d2c903f0108)
+## An toàn
+
+- Kho này công khai. Không đưa lên giấy tờ cá nhân, CV, tài liệu của khách, mật khẩu, mã đăng nhập hay token.
+- Harold tự đăng nhập và tự gõ mã xác minh ở GitHub, Cloudflare và Google.
+
+## Mẫu brief và báo giá
+
+Dùng mẫu trong `docs/BUYER-BRIEF.md` và cách báo giá trong `docs/SOURCING-OPERATIONS.md`.

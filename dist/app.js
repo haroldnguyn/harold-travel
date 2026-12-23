@@ -258,7 +258,7 @@ const serviceDetailOptions = {
   "Nội Bài airport pickup": ["Flight and drop-off", "e.g. VN 310, arriving 18:20, hotel near Hoàn Kiếm"],
   "Business visit and introductions": ["Industry or visit goal", "e.g. Furniture sourcing, two factory visits near Hanoi"],
   "Hotels and accommodations": ["Room needs and neighborhood", "e.g. Two rooms in the Old Quarter, near the lake"],
-  "Property and relocation": ["Neighborhood and viewing goal", "e.g. Apartment rentals around West Lake"],
+  "Property and relocation": ["Neighborhood and type of home", "e.g. A two-bedroom rental around West Lake"],
   "Private car and driver": ["Pickup, stops and drop-off", "e.g. Central Hanoi to Tràng An, then Tam Cốc"],
   "Private guide": ["Guiding language and interests", "e.g. English-speaking guide for Hanoi history"]
 };

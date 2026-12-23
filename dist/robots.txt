@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trip.haroldbusiness.com/sitemap.xml

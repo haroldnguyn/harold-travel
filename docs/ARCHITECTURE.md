@@ -20,7 +20,8 @@ Trang chính mở bằng ảnh Hà Nội lúc hoàng hôn, giới thiệu sourci
 - `serviceDetailOptions` điều khiển trường tùy chọn theo dịch vụ. Giá trị option trong form và `data-service` của nút cần khớp giá trị dùng trong JavaScript. `procurementServices` xác định các loại yêu cầu hiện trường công ty, số lượng và thị trường đích. Fieldset bị vô hiệu hóa với các dịch vụ khác để dữ liệu mua hàng không bị đưa vào yêu cầu ngoài phạm vi.
 - Bản nháp được tạo bằng `FormData`, mã hóa khi tạo URL email hoặc WhatsApp, và giữ trong bộ nhớ của trang. Website chưa có hệ thống lưu yêu cầu, thanh toán hay CRM.
 - `dist/contact.js` định nghĩa các kênh công khai. Mảng điều khiển liên kết chỉ hiện kênh có cấu hình hợp lệ. Email dự phòng khi tắt JavaScript là một liên kết riêng trong HTML.
-- Tệp triển khai duy nhất của ChatGPT Sites là `.openai/hosting.json`. Website và ảnh trong `dist/` có thể chạy trên dịch vụ lưu trữ tĩnh khác.
+- `.github/workflows/pages.yml` đưa `dist/` lên GitHub Pages khi nhánh `main` thay đổi. `scripts/check.py` đọc đường dẫn `dist/` từ `.openai/hosting.json`, nên giữ tệp đó.
+- `dist/sitemap.xml` liệt kê các trang công khai và `dist/robots.txt` trỏ tới sitemap. Bước kiểm tra báo lỗi nếu sitemap không khớp với các trang.
 
 ## Tư liệu
 

@@ -62,4 +62,10 @@ for relative in re.findall(r"url\((assets/[^)]+)\)", (DIST / "styles.css").read_
 for source in sorted(DIST.glob("*.js")):
     subprocess.run(["node", "--check", str(source)], check=True)
 
-print(f"Checked {len(pages)} HTML pages, local links, images, CSS assets and JavaScript syntax.")
+host = (DIST / "CNAME").read_text(encoding="utf-8").strip()
+listed = set(re.findall(r"<loc>([^<]+)</loc>", (DIST / "sitemap.xml").read_text(encoding="utf-8")))
+expected = {f"https://{host}/{'' if name == 'index.html' else name}" for name in pages}
+assert listed == expected, f"Sitemap does not match the pages: {sorted(listed ^ expected)}"
+assert f"Sitemap: https://{host}/sitemap.xml" in (DIST / "robots.txt").read_text(encoding="utf-8"), "robots.txt does not point to the sitemap"
+
+print(f"Checked {len(pages)} HTML pages, sitemap, local links, images, CSS assets and JavaScript syntax.")
