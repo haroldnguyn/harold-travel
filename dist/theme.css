@@ -445,8 +445,7 @@ summary::after{color:var(--coral)}
 @media (min-width:781px){.statement-inner{grid-template-columns:minmax(0,1fr) minmax(260px,340px);align-items:center}}
 .statement-portrait{margin:0}
 .statement-portrait img{aspect-ratio:4/5;height:auto;object-fit:cover;border-radius:2px;box-shadow:0 24px 60px #4a356633}
-.statement-sign{flex-wrap:wrap;padding:16px 0 0}
-.sign-note{flex:0 0 100%;font-size:.92rem;line-height:1.5;color:var(--text)}
+.statement-sign{padding:16px 0 0}
 .sign-name strong{display:block;font:400 1.12rem/1.2 var(--serif)}
 .visit-grid{align-items:start}
 .visit-side{display:flex;flex-direction:column}
