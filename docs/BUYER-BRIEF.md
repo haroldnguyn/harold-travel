@@ -13,6 +13,8 @@ Use this template to ask Harold Let’s Go for a Vietnam sourcing or factory vis
 | Work you want quoted | Research, samples, negotiations, QC, freight, factory visit or introductions |
 | Quality, testing or packaging requirements | |
 | Potential factories or regions to visit | |
-| Travel dates, visitors, interpretation or access needs | |
+| Travel dates, visitors and access needs | |
+| Interpreter: languages, subject and hours | |
+| Car: flight number, pickup, stops, bags and expected waiting time | |
 
 Attach non-sensitive reference files to your email. Agree on a secure channel for confidential materials. Approve commercial commitments and provider costs in writing.

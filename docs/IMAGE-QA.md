@@ -2,7 +2,7 @@
 
 ## Thay đổi trên website
 
-- Hai lối vào cho khách mua hàng dùng ảnh Hải Phòng và xưởng gốm Bát Tràng làm bối cảnh có ghi nguồn. Chú thích ghi đúng địa điểm minh họa.
+- Hàng dịch vụ xe trên trang chủ dùng ảnh đường trên cao ở Hà Nội (Unsplash), hàng thăm nhà máy dùng ảnh xưởng gốm Bát Tràng, đều có ghi nguồn. Phần giới thiệu dùng ảnh Harold ở quán cà phê thay ảnh cầm lái, để khách không hiểu là Harold tự chở khách.
 - Ảnh đầu trang có bản ngang và dọc, mỗi bản có thêm nguồn nhỏ. Ảnh thẻ chọn nguồn theo kích thước hiển thị. Ảnh chính tải ưu tiên và ảnh dưới nếp gấp tải khi gần vùng nhìn.
 - Mỗi ảnh có tỷ lệ kích thước khai báo, mô tả thay thế và điểm cắt theo khoảng độ rộng. Trang ghi nguồn và giấy phép cho các ảnh đang dùng.
 

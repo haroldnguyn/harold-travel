@@ -259,11 +259,28 @@ const serviceDetailOptions = {
   "Business visit and introductions": ["Industry or visit goal", "e.g. Furniture sourcing, two factory visits near Hanoi"],
   "Hotels and accommodations": ["Room needs and neighborhood", "e.g. Two rooms in the Old Quarter, near the lake"],
   "Property and relocation": ["Neighborhood and type of home", "e.g. A two-bedroom rental around West Lake"],
-  "Private car and driver": ["Pickup, stops and drop-off", "e.g. Central Hanoi to Tràng An, then Tam Cốc"],
+  "Private car and driver": ["Pickup, stops and drop-off", "e.g. Hotel in Hanoi, factory in Bắc Ninh, back by 18:00"],
+  "Interpreting for meetings and visits": ["Languages and subject", "e.g. English and Vietnamese, two meetings on injection moulding"],
   "Private guide": ["Guiding language and interests", "e.g. English-speaking guide for Hanoi history"]
 };
 
+const alsoNeeded = document.getElementById("also-needed");
+const alsoNeededOptions = [...alsoNeeded.querySelectorAll("[data-for]")];
+const tripServices = new Set(alsoNeededOptions.map((option) => option.dataset.for));
+
+function updateAlsoNeeded() {
+  const relevant = tripServices.has(serviceField.value);
+  alsoNeeded.hidden = !relevant;
+  alsoNeeded.disabled = !relevant;
+  alsoNeededOptions.forEach((option) => {
+    const chosen = option.dataset.for === serviceField.value;
+    option.hidden = chosen;
+    option.querySelector("input").disabled = chosen;
+  });
+}
+
 function updateServiceDetail() {
+  updateAlsoNeeded();
   const details = serviceDetailOptions[serviceField.value];
   const procurement = procurementServices.has(serviceField.value);
   procurementFields.hidden = !procurement;
@@ -325,6 +342,7 @@ form.addEventListener("submit", (event) => {
     preferredJourney && "Preferred itinerary: " + preferredJourney,
     budget && "Budget range: " + budget,
     extraDetails && serviceDetailOptions[service][0] + ": " + extraDetails,
+    input.has("alsoNeeded") && "Also needed: " + input.getAll("alsoNeeded").join(", "),
     notes && "Details: " + notes
   ].filter((line, index) => line || index === 1).join("\n");
   messageField.value = message;
@@ -388,7 +406,7 @@ if (document.body.classList.contains("home") && siteHeader) {
 
 // Gentle reveal of sections as they come into view, unless the visitor prefers less motion.
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const revealItems = document.querySelectorAll(".statement-text, .statement-facts li, .section-intro, .journey-card, .buyer-path, .sourcing-grid article, .cine-band-copy, .portrait, .about-intro, .services-grid article");
+  const revealItems = document.querySelectorAll(".statement-text, .statement-facts li, .section-intro, .journey-card, .core-row, .sourcing-grid article, .cine-band-copy, .portrait, .about-intro, .services-grid article");
   const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;

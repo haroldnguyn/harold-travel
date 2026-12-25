@@ -67,8 +67,8 @@ async function testLayout(browser) {
       mkdirSync(screenshots, { recursive: true });
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.screenshot({ path: join(screenshots, "harold-hero-" + width + ".png") });
-      await page.locator(".buyer-paths").scrollIntoViewIfNeeded();
-      await page.screenshot({ path: join(screenshots, "harold-buyer-" + width + ".png") });
+      await page.locator("#core").scrollIntoViewIfNeeded();
+      await page.screenshot({ path: join(screenshots, "harold-core-" + width + ".png") });
       await page.locator("#visit-plan").scrollIntoViewIfNeeded();
       await page.screenshot({ path: join(screenshots, "harold-visit-" + width + ".png") });
       await page.locator("#journeys").scrollIntoViewIfNeeded();
@@ -82,9 +82,9 @@ async function testLayout(browser) {
   await page.keyboard.press("Escape");
   assert.equal(await page.locator("#site-nav").isVisible(), false);
   await page.getByRole("button", { name: "Open menu" }).click();
-  await page.locator("#site-nav").getByRole("link", { name: "Logistics", exact: true }).click();
+  await page.locator("#site-nav").getByRole("link", { name: "Interpreter", exact: true }).click();
   assert.equal(await page.locator("#site-nav").isVisible(), false);
-  assert.equal(await page.locator('#site-nav a[href="#services"]').getAttribute("aria-current"), "location");
+  assert.equal(await page.locator('#site-nav a[href="#interpreting"]').getAttribute("aria-current"), "location");
   await page.close();
 
   const retina = await createPage(browser, {viewport:{width:390,height:844},deviceScaleFactor:2});
@@ -100,7 +100,7 @@ async function testJourneysAndInquiry(browser) {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
   await page.goto(fixture);
-  assert.match(await page.title(), /Vietnam Sourcing/);
+  assert.match(await page.title(), /Business Trips, Cars & Interpreters in Vietnam/);
   await page.getByRole("link", { name: "See a sample visit", exact: true }).click();
   assert.match(page.url(), /#visit-plan$/);
   await page.getByRole("link", { name: "Share my product list", exact: true }).click();
@@ -144,6 +144,26 @@ async function testJourneysAndInquiry(browser) {
   assert.equal(await page.locator('.route-line [data-stop="sa-pa"]').getAttribute("aria-pressed"), "true");
   await page.locator('.route-line [data-stop="all"]').click();
   assert.equal(await page.locator(".journey-card:visible").count(), 5);
+
+  for (const [link, service, detail] of [
+    ["Ask for a car", "Private car and driver", /Pickup, stops and drop-off/],
+    ["Ask for an interpreter", "Interpreting for meetings and visits", /Languages and subject/]
+  ]) {
+    await page.getByRole("link", { name: link, exact: true }).click();
+    assert.equal(await page.locator('[name="service"]').inputValue(), service);
+    assert.equal(await page.getByRole("textbox", { name: detail }).isVisible(), true);
+    assert.equal(await page.locator("#also-needed label:visible").count(), 3);
+  }
+  await page.getByRole("checkbox", { name: "Car with a driver" }).check();
+  await page.getByRole("checkbox", { name: "Airport pickup" }).check();
+  await page.getByRole("button", { name: "Review my inquiry" }).click();
+  assert.match(await page.getByRole("textbox", { name: "Prepared inquiry" }).inputValue(), /interpreting for meetings and visits[\s\S]*Also needed: car with a driver, airport pickup/);
+  await page.getByRole("button", { name: "Close inquiry" }).click();
+  await page.getByRole("link", { name: "Share my product list", exact: true }).click();
+  assert.equal(await page.locator("#also-needed").isVisible(), false);
+  await page.getByRole("button", { name: "Review my inquiry" }).click();
+  assert.doesNotMatch(await page.getByRole("textbox", { name: "Prepared inquiry" }).inputValue(), /Also needed/);
+  await page.getByRole("button", { name: "Close inquiry" }).click();
 
   const expected = [
     ["A Taste of Hanoi", "food", 3], ["Rivers & Rice Fields", "ninh-binh", 4],
@@ -244,7 +264,7 @@ async function testContactAndNoScript(browser) {
     await testLayout(browser);
     await testJourneysAndInquiry(browser);
     await testContactAndNoScript(browser);
-    console.log("Passed: 54 decoded image layouts at 6 widths, responsive phone assets at 1×/2×, menu and navigation, destination filters, 5 shareable itineraries, itinerary handoff, remote sourcing, freight, factory visits and airport requests, validation, edit, copy, email, configured WhatsApp/social links and no-JavaScript fallback.");
+    console.log("Passed: 72 decoded image layouts at 6 widths, responsive phone assets at 1×/2×, menu and navigation, destination filters, 5 shareable itineraries, itinerary handoff, car, interpreter and combined requests, remote sourcing, freight, factory visits and airport requests, validation, edit, copy, email, configured WhatsApp/social links and no-JavaScript fallback.");
   } finally {
     await browser.close();
   }
