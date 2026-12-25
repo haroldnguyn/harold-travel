@@ -452,7 +452,7 @@ summary::after{color:var(--coral)}
 .visit-photo{margin:0;border-radius:2px;overflow:hidden;box-shadow:0 30px 70px #0e1b3166}
 .visit-photo img{aspect-ratio:5/4;height:auto;object-fit:cover}
 .visit-side .visit-sample{position:relative;margin:-64px 0 0 clamp(24px,4vw,56px);background:#1c2a4ff2}
-main img[data-frame="v-hanoi-harold"]{object-position:50% 30%}
+main img[data-frame="v-hanoi-harold"]{object-position:30% 60%}
 main img[data-frame="v-business"]{object-position:40% 35%}
 main img[data-frame="v-portrait"]{object-position:30% 70%}
 @media (max-width:780px){
